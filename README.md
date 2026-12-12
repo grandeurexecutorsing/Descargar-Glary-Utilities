@@ -10,32 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Glary Utilities** for Windows.
-
-<p align="center">
-  <a href="https://glary.moltora.com/">
-    <img src="https://img.shields.io/badge/Download-Glary%20Utilities-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Glary Utilities">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Descargar Glary Utilities** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[glary.moltora.com](https://glary.moltora.com/)** |
-| **Full URL** | `https://glary.moltora.com/` |
+| **Direct link** | **[Download](https://fofxlxprhls.nelkora.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — glary.moltora.com](https://glary.moltora.com/)** (link above)
+1. Open **[Link](https://fofxlxprhls.nelkora.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://glary.moltora.com/"><strong>⬇ Download Glary Utilities now</strong></a></p>
-
----
 
 ## About
 
